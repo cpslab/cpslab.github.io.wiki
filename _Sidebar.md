@@ -1,4 +1,4 @@
-* [🏠 リニューアル中](https://cps.im.dendai.ac.jp)
+* [🏠 リニューアル中](https://cpslab.github.io/)
 * [🏚 旧 CPS ホームページ](https://cps.im.dendai.ac.jp)
 * [🎮 NEW GAME!!](https://cps-newgame.elzup.com/)
 * [🎫 残留申請Neo](https://zanryu-neo.elzup.com/users/sign_in)
